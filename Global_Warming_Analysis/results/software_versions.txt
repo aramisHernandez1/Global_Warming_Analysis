@@ -1,8 +1,8 @@
 
-Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
-Pandas: 3.1.1
-NumPy: 2.5.5
-Matplotlib: 3.11.2
+Python: 3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]
+Pandas: 3.0.5
+NumPy: 2.4.2
+Matplotlib: 3.10.8
 SciPy: 1.18.1
 Scikit-learn: 1.9.1
 Statsmodels: 0.15.0
