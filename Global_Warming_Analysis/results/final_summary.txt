@@ -1,0 +1,232 @@
+
+GLOBAL WARMING DATA SCIENCE PROJECT
+============================================================
+
+Title:
+Analysis of Global Temperature Trends Using NOAA Data
+and Machine Learning
+
+1. RESEARCH OBJECTIVE
+------------------------------------------------------------
+The objective of this research is to investigate long-term
+changes in global land and ocean temperature anomalies,
+determine whether warming is statistically significant,
+compare historical warming rates, and evaluate statistical
+and machine learning prediction methods.
+
+2. DATA SOURCE
+------------------------------------------------------------
+Source: NOAA Global Surface Temperature Dataset v6.1
+
+Dataset URL:
+https://www.ncei.noaa.gov/data/noaa-global-surface-temperature/v6.1/access/timeseries/aravg.ann.land_ocean.90S.90N.v6.1.0.202610.asc
+
+Historical period: 1850-2025
+Primary analysis period: 1950-2025
+
+Historical observations: 176
+Primary observations: 76
+
+Missing temperature values:
+0
+
+Duplicate years:
+0
+
+3. DESCRIPTIVE STATISTICS
+------------------------------------------------------------
+Mean temperature anomaly:
+-0.254840 degrees C
+
+Standard deviation:
+0.362849 degrees C
+
+Warmest year: 2024
+Warmest anomaly:
+0.646117 degrees C
+
+Coldest year: 1964
+Coldest anomaly:
+-0.789712 degrees C
+
+First ten-year average:
+-0.622926 degrees C
+
+Last ten-year average:
+0.400136 degrees C
+
+Difference between ten-year averages:
+1.023062 degrees C
+
+4. LINEAR REGRESSION ANALYSIS
+------------------------------------------------------------
+Annual warming rate:
+0.015406 degrees C per year
+
+Decadal warming rate:
+0.154059 degrees C per decade
+
+Estimated warming over the study interval:
+1.155443 degrees C
+
+R-squared: 0.879113
+
+Explained variation:
+87.91 percent
+
+Ordinary regression p-value:
+1.099198e-35
+
+5. STATISTICAL HYPOTHESIS TESTING
+------------------------------------------------------------
+Null hypothesis:
+The long-term temperature trend is zero or negative.
+
+Alternative hypothesis:
+The long-term temperature trend is positive.
+
+Significance level: 0.05
+
+Method:
+Ordinary least squares regression with HAC standard
+errors and a maximum lag of five years.
+
+HAC standard error:
+0.001404
+
+T-statistic:
+10.970208
+
+One-sided p-value:
+1.777347e-17
+
+95 percent confidence interval for warming per decade:
+
+Lower bound: 0.126077 degrees C
+Upper bound: 0.182041 degrees C
+
+Decision:
+Reject the null hypothesis.
+
+Conclusion:
+There is statistically significant evidence of a positive global warming trend.
+
+6. HISTORICAL WARMING RATE COMPARISON
+------------------------------------------------------------
+   Period  Observations  Warming_Per_Decade
+1850-1899            50           -0.023059
+1900-1949            50            0.082072
+1950-1979            30            0.040906
+1980-1999            20            0.125991
+2000-2025            26            0.265655
+
+Highest estimated warming period:
+2000-2025
+
+Highest estimated warming rate:
+0.265655
+degrees C per decade
+
+7. MACHINE LEARNING ANALYSIS
+------------------------------------------------------------
+Input features:
+Year and previous-year temperature anomaly
+
+Target variable:
+Annual global temperature anomaly
+
+Training observations: 60
+Testing observations: 15
+
+Training period:
+1951-2010
+
+Testing period:
+2011-2025
+
+Models evaluated:
+
+- Persistence Baseline
+- Linear Regression
+- Decision Tree
+- Random Forest
+
+MODEL PERFORMANCE
+------------------------------------------------------------
+               Model    MAE_C   RMSE_C        R2  RMSE_Improvement_Percent
+Persistence Baseline 0.097928 0.116755  0.610372                  0.000000
+   Linear Regression 0.131319 0.165586  0.216309                -41.823161
+       Decision Tree 0.227513 0.271332 -1.104262               -132.393816
+       Random Forest 0.253368 0.305056 -1.659851               -161.278320
+
+BEST OVERALL PREDICTIVE APPROACH
+------------------------------------------------------------
+Model: Persistence Baseline
+
+MAE: 0.097928 degrees C
+RMSE: 0.116755 degrees C
+R-squared: 0.610372
+
+BEST TRAINED MACHINE LEARNING MODEL
+------------------------------------------------------------
+Model: Linear Regression
+
+MAE: 0.131319 degrees C
+RMSE: 0.165586 degrees C
+R-squared: 0.216309
+
+8. RESEARCH CONCLUSIONS
+------------------------------------------------------------
+The analysis identifies a positive long-term global
+temperature trend during the primary study period.
+
+The statistical hypothesis test evaluates whether this
+warming trend remains significant after accounting for
+potential autocorrelation.
+
+Historical comparisons show that estimated warming rates
+vary across different periods, with the highest estimated
+rate occurring during 2000-2025.
+
+The machine learning experiment demonstrates that more
+complex models do not necessarily produce more accurate
+predictions than a simple statistical baseline.
+
+9. RESEARCH LIMITATIONS
+------------------------------------------------------------
+- The dataset contains annual global averages rather
+  than regional temperature observations.
+
+- Temperature anomalies are relative to a reference
+  period and are not absolute temperatures.
+
+- Historical warming periods have different lengths.
+
+- Comparing historical slopes does not independently
+  establish statistically significant acceleration.
+
+- The predictive models use only two input features.
+
+- The testing dataset contains only 15 observations.
+
+- Model hyperparameters were not optimized through
+  time-series cross-validation.
+
+- The models produce one-year-ahead statistical
+  predictions, not long-term climate projections.
+
+- This analysis does not independently establish the
+  physical causes of global warming.
+
+10. GENERATED FIGURES
+------------------------------------------------------------
+01_global_temperature.png
+02_rolling_average.png
+03_decade_comparison.png
+04_linear_regression.png
+05_warming_rates.png
+06_model_predictions.png
+
+============================================================
+END OF RESEARCH SUMMARY
+============================================================

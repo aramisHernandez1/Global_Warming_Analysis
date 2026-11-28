@@ -1,0 +1,41 @@
+
+STATISTICAL HYPOTHESIS TESTING
+==================================================
+
+Analysis period: 1950-2025
+Observations: 76
+
+Null hypothesis:
+The long-term temperature trend is zero or negative.
+
+Alternative hypothesis:
+The long-term temperature trend is positive.
+
+Significance level: 0.05
+
+Method:
+Ordinary least squares regression with HAC
+standard errors and a maximum lag of 5 years.
+
+RESULTS
+--------------------------------------------------
+Annual warming rate: 0.015406 °C
+Decadal warming rate: 0.154059 °C
+
+HAC standard error: 0.001404
+T-statistic: 10.970208
+
+Two-sided p-value: 3.554695e-17
+One-sided p-value: 1.777347e-17
+
+95% confidence interval for warming per decade:
+Lower bound: 0.126077 °C
+Upper bound: 0.182041 °C
+
+DECISION
+--------------------------------------------------
+Reject the null hypothesis.
+
+CONCLUSION
+--------------------------------------------------
+There is statistically significant evidence of a positive global warming trend.
